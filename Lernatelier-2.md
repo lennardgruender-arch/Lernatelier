@@ -18,8 +18,8 @@ Diese Blöcke können Sie entfernen oder zur Orientierung stehen lassen.
 8.  Speichern Sie die Datei und publizieren Sie sie (`git push`).
 -->
 
-- Name: Exemplibus Exemplio
-- Zeitraum: tt.mm.jjjj bis tt.mm.jjjj
+- Name: Lennard Gruender
+- Zeitraum: 23.10.2026 bis 18.12.2026
 
 ## Grob-Planung
 Nach hollen vom normalen BBB Unterricht
