@@ -113,6 +113,17 @@ und ich hqabe alle Aufgaben gemacht.
 ...Ihr Text...
 
 
+### Planung 18.12.2026
+
+- [ ] ...
+- [ ] ...
+- [ ] ...
+
+#### Tagesreflexion
+
+...
+
+
 <!--
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
 -->
