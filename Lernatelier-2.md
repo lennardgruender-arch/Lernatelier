@@ -22,7 +22,9 @@ Diese Blöcke können Sie entfernen oder zur Orientierung stehen lassen.
 - Zeitraum: 23.10.2026 bis 18.12.2026
 
 ## Grob-Planung
-Nach hollen vom normalen BBB Unterricht
+
+Nachholen vom normalen BBB-Unterricht
+
 ### Noten
 <!--
 Wo stehen Sie mit Ihren Noten? In welchen Modulen waren Sie besonders stark;
@@ -34,18 +36,18 @@ in welchen sind die ungenügend? Welche davon sind besonders wichtig?
 ### Veränderungen
 <!--
 Was möchten Sie generell im Vergleich zur letzten Lernperiode anpassen?
--->Konzentrirter arbeiten und regelmässiger Arbeiten
+-->
 
-...Ihr Text...
+Konzentrierter und regelmässiger arbeiten
 
 ### Projekte / neue Technologien
 <!--
 Was für Projekte/neue Technologien möchten Sie gerne in dieser Lernperiode lernen?
 Verlinken Sie zu den GitHub Repos Ihrer Projekte.
 (Können Sie später nach und nach einfügen.)
--->Nachhollen von den Sachen aus dem Normalen Unterricht
+-->
 
-...Ihr Text...
+Nachholen von den Sachen aus dem normalen Unterricht
 
 ### Generelle Ziele
 <!--
@@ -73,12 +75,13 @@ Markieren Sie beendete Arbeitspakete mit einem x.
 Beispiele:
 - [ ] noch nicht erledigte Aufgabe
 - [x] erledigte Aufgabe
--->Aufgabe Dokumentation 162 erstellen 
-Aufgaben Presentation erstellen 
+-->
 
-- [ ] ...Ihr Text...Aufgaben Presentation erstellen 
-- [ ] ...Ihr Text...Aufgabe Dokumentation 431 erstellen
-- [ ] Programiern von den Knöpfen beim Taktgeber
+Aufgabe: Dokumentation 162 und Präsentation erstellen
+
+- [ ] Präsentation erstellen
+- [ ] Dokumentation 431 erstellen
+- [ ] Knöpfe beim Taktgeber programmieren
 - [ ] ...Ihr Text...
 
 ### Planung tt.mm.jjjj
@@ -90,16 +93,14 @@ Markieren Sie beendete Arbeitspakete mit einem x.
 Beispiele:
 - [ ] noch nicht erledigte Aufgabe
 - [x] erledigte Aufgabe
--->Aufgabe Dokumentation  erstellen 
-Aufgaben Presentation erstellen 
+-->
 
+Aufgabe: Dokumentation und Präsentation erstellen
 
-- [ ] ...Ihr Text...Aufgaben Presentation erstellen 
-- [ ] ...Ihr Text...Aufgabe Dokumentation 320 erstellen
-- [ ] Programiern von den Knöpfen beim Taktgeber
-- [ ] the farmer wass replaced gespielt
-
-
+- [ ] Präsentation erstellen
+- [ ] Dokumentation 320 erstellen
+- [ ] Knöpfe beim Taktgeber programmieren
+- [ ] «The Farmer Was Replaced» gespielt
 
 #### Tagesreflexion
 <!--
@@ -107,11 +108,9 @@ Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
 und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
 Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
--->  Ich habe the farmer was repalce gespieltr und habe eben grundsätze des programieren gelernt 
-und ich hqabe alle Aufgaben gemacht.
+-->
 
-...Ihr Text...
-
+Ich habe «The Farmer Was Replaced» gespielt und dabei Grundsätze des Programmierens gelernt. Ich habe alle Aufgaben gemacht.
 
 ### Planung 18.12.2026
 
